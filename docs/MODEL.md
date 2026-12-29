@@ -44,3 +44,7 @@ The model-specific implementation and required helpers are now copied into this 
 ## Reference-policy follow-up
 
 The chronology remains unchanged. See [reference-policy investigation](REFERENCE-POLICY.md) for the matching current-service-harvest dataset, unavailable live primary verification and remaining HijriDate publication/revision conflict.
+
+## Display and dependencies
+
+The module uses its own calculated fields for all five display formats. It uses GLib and the system C library, with no ICU build or runtime requirement. Month and era data are part of the provider. English is the fallback for calendar-specific names without a matching translation.
