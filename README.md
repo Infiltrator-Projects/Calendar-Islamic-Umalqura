@@ -2,11 +2,8 @@
 
 Umm al-Qura is a published Saudi calendar. Its criteria and issued tables have changed. In current-era discussion both conjunction relative to sunset and moonset relative to sunset at Mecca matter. A modern visibility rule cannot reconstruct every earlier issued month. This edition freezes month starts for deterministic conversion.
 
-The InfiltratorOS calendar resource `islamic-umalqura` implements the [Islamic Umm al-Qura Calendar reference](docs/reference/README.md). The reference covers the selected historical convention, calculations, numerical limits, worked examples, vocabulary, public interface and sources.
+The InfiltratorOS calendar resource `islamic-umalqura` implements the rules in the [Islamic Umm al-Qura Calendar manual](docs/GUIDE.pdf). The PDF includes the historical convention, calculations, numerical limits, worked examples, vocabulary, public interface, reconstruction procedure, tests and sources.
 
-- [Offline reconstruction and independent testing](docs/reference/REBUILD.md)
-- [Feature and evidence register](docs/reference/COVERAGE.md)
-- [Illustrated reading guide](docs/GUIDE.pdf)
 - [Source history](SOURCE.md)
 
 ## Build and verify
