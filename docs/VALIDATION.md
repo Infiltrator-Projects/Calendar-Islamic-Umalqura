@@ -1,3 +1,5 @@
+> Historical notes for the previous implementation at `f7fec45a02c0`. See the [current build and test](../README.md#build-and-test).
+
 # Islamic Umm al-Qura Calendar — copy validation
 
 ## Completed checks
