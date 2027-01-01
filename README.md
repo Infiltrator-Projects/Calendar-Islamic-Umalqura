@@ -23,3 +23,7 @@ The portable resource is `build/Islamic Umm al-Qura Calendar.so`. Use `make deb`
 ## Model boundary
 
 AH 1343–1500 uses HijriDate 2.7.0 month starts. Its reduced day numbers require addition of 2400000. The outer bands use the project projection, independently reconstructed from ICU month bits with the explicit join at 1343. The archived reference-policy investigation predates this change. Do not present the entire range as observed or as an undertaking about future official dates.
+
+## Installed files
+
+The portable and native packages install `/System/Libraries/Calendars/Islamic Umm al-Qura.so` and `/System/Resources/Manuals/Calendars/Islamic Umm al-Qura.pdf`. The package identifier remains `calendar-islamic-umalqura`.
